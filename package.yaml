@@ -1,6 +1,6 @@
 name:                learn-you-a-haskell-for-great-good
 version:             0.1.0.0
-github:              "githubuser/learn-you-a-haskell-for-great-good"
+gitlab:              "gitlabuser/learn-you-a-haskell-for-great-good"
 license:             BSD3
 author:              "Kristin Brooks"
 maintainer:          "kristin.ruth.brooks@gmail.com"
@@ -17,7 +17,7 @@ extra-source-files:
 # To avoid duplicated efforts in documentation and dealing with the
 # complications of embedding Haddock markup inside cabal files, it is
 # common to point users to the README.md file.
-description:         Please see the README on GitHub at <https://github.com/githubuser/learn-you-a-haskell-for-great-good#readme>
+description:         Please see the README on GitLab at <https://gitlab.com/gitlabuser/learn-you-a-haskell-for-great-good/-/blob/master/README.md>
 
 dependencies:
 - base >= 4.7 && < 5
